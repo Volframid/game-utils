@@ -68,7 +68,7 @@ module.exports.NetworkMod = function GameUtils(mod) {
     base.hook('S_LOGIN','event',{order:-1000},()=>reset(false));
     base.hook('S_LOAD_TOPO','event',{order:-1000},()=>reset(true));
     base.listen(mod.game,'leave_game',()=>reset(false));
-    base.listen(events,'changed',()=>{drops.refresh();if(config.fpsEnabled)fps.reconcile();camera.apply();party.refresh();bodyBlock.refresh();day.refresh();cache.refresh();fixes.refresh();access.refresh();});
+    base.listen(events,'changed',()=>{instant.refresh();drops.refresh();if(config.fpsEnabled)fps.reconcile();camera.apply();party.refresh();bodyBlock.refresh();day.refresh();cache.refresh();fixes.refresh();access.refresh();});
   }catch(error){closed=true;if(panel)panel.close();bodyBlock?.close();day?.close();cache?.close();fixes?.close();access?.close();for(const value of scopes)value.close();throw error;}
   this.destructor=()=>{if(closed)return;fps.resetSession(true);closed=true;panel.close();box.close();party.close();instant.reset();bodyBlock.close();day.close();cache.close();fixes.close();access.close();for(const value of scopes)value.close();drops.close();};
 };

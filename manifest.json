@@ -2,9 +2,9 @@
   "files": {
     ".gitignore": "6e6683dbce40ba345e775a1b280be2f6e3212cf1d5da77d81d4451ace5a422bb",
     "LICENSE": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2",
-    "README.md": "b559dad9fd0b73217252cbcb76192dc39cd602fbe5e0180f715f6f0b9e2f18de",
-    "index.js": "7198b9b37a89bcf35161a80be3ebda60965e5e87564b133ff3b9f613ab5d1f31",
-    "module.json": "fd7256258d3b2fb6844e54e3dc4a733905593d2094959cee70a90fc2e0157c1f",
+    "README.md": "4f89d004e8d1d15f994aca0a2cf40bbc8154be74d3f293073c4964e9b7a06095",
+    "index.js": "d9101fd03061fb8b8f025d1f3f143fe78d4a3aa993e5dde07f00c9541ce1add8",
+    "module.json": "9ee8aee99c8c1df9f6a158679f112d9d4d59dedf4486d1fed6c48a6d45d4bc7a",
     "lib/body-block.js": "0819051f82067a2549d39c02bd778a3985d41880b3411f84b477e96e97e40936",
     "lib/boxes.js": "aa119429e744486c9d41b6e841798d0baf650edfbe0c14b1a25fdbc1d85a97a8",
     "lib/camera.js": "8644c719ad96110552425ebd2066613578491a36752e4b0b7df7098b80fe5ab9",
@@ -13,8 +13,8 @@
     "lib/day-catalog.js": "42e0ea795757084096f16959a41bda02afddc40f2fafa287b3a047455dfedbcb",
     "lib/drops.js": "2f299bdaec6d6b6fa404c5e31fd5d6d6fe59ffccb7dc95505f08aec10362e249",
     "lib/features.js": "12e1906b9b2b8b881afc6b1440e5d9d8b624bd9a6c134d5be9aa81019d7bec1b",
-    "lib/fps.js": "da67b189c2f7bfa4a38b7c0a278b4d7d45225ca68109f0c40669e22f50c5c652",
-    "lib/instant.js": "febe72d51c9bc6c1e88d84c1ec95e590b71deefb113bfc11117616d4c9934f9b",
+    "lib/fps.js": "bc9361ea822693b55ba26d35b292ae7b06e8784c7e0604dfeeba50e2c0b853d9",
+    "lib/instant.js": "1f0dbf1efb137114c749f8e33ae8dadb7e0025d4c5ae101833002bb8474851e7",
     "lib/messages.js": "e3e0ff18fad47fa06abd8fee73f5ceb13727f31cf7d6dc4b1f62310d59e8d442",
     "lib/panel-actions.js": "f2da36a7a0d0dbe618436d3e0cc589b9aad61f5ba4c58d526cab521b57f95c42",
     "lib/panel.js": "444a3b84ba531094d1145a81658c067fa166a382f5997da950055f396e562999",
@@ -47,6 +47,7 @@
     "ui/main.js": "7dedcd9fbf6b043c896f5b8a786472b2237f9da6d094c2b7e5462ca643f4ec10",
     "ui/preload.js": "9a0e115e9f109316cfa32eac6a2e7fd3a52288b5f232f0c4914c401d85c19514",
     "client/S1UI_CardComposeWindow.gpk": "812ce57e62351d84159bab36c44376bc3b78714f37f0dff8d03dfe2df5f21839",
-    "lib/instant-cards.js": "54beee538169730ad6c5aea0a3a60c1db188f340dbdd5eb4548a70c933e30983"
+    "lib/instant-cards.js": "54beee538169730ad6c5aea0a3a60c1db188f340dbdd5eb4548a70c933e30983",
+    "lib/forge-trace.js": "d92b749015c31525dfaed39133d23e311624fa4a6dfd1b7b5b36bc35fd8009c2"
   }
 }
